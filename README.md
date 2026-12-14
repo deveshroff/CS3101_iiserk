@@ -8,8 +8,6 @@ This repository contains code I wrote while taking CS3101, offered by the Depart
 It includes solved problem sets, class tests and the endsemester exam, shared as a reference for future students. 
 Please use them to check your understanding after attempting the problems yourself.
 
---
-
 ## Topics:
 
 1) Introduction to C programming: Datatypes, variables and constants, operators, assignments, expressions, input/output, 
